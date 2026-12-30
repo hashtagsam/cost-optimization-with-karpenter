@@ -2,7 +2,7 @@
 
 An AWS EKS cluster where **Karpenter**, not fixed node groups, buys the compute: Spot-first, right-sized, ARM or x86, and removed again when idle. Built with **Terraform**, with Kyverno guardrails, Prometheus/Grafana/OpenCost for proof, and keyless GitHub Actions CI/CD.
 
-`make report` compares the live price of your running nodes against a static 6 × m6i.xlarge on-demand node group. On the burst demo the saving is typically 60–75% (Spot prices vary by hour and AZ).
+`make report` compares the live price of your running nodes against a static 6 × m6i.xlarge on-demand node group. On the burst demo, the saving is typically about 51% (Spot prices vary by hour and AZ).
 
 For the story behind the project (goals, problems hit, alternatives and next steps) see [docs/PROJECT-WRITEUP.md](docs/PROJECT-WRITEUP.md).
 
